@@ -1,0 +1,46 @@
+{
+  "node": "v24.24.0",
+  "platform": "win32",
+  "architecture": "x64",
+  "orders": 1723,
+  "events": 15759,
+  "warmupBatches": 3,
+  "checksum": 3615541,
+  "tests": [
+    {
+      "name": "simulate_and_metrics",
+      "n": 50,
+      "batch": 1,
+      "medianMs": 17.6027,
+      "p95Ms": 27.6628
+    },
+    {
+      "name": "snapshot",
+      "n": 100,
+      "batch": 30,
+      "medianMs": 0.031,
+      "p95Ms": 0.0643
+    },
+    {
+      "name": "import_log",
+      "n": 30,
+      "batch": 1,
+      "medianMs": 108.6972,
+      "p95Ms": 175.6042
+    },
+    {
+      "name": "rank_24",
+      "n": 12,
+      "batch": 1,
+      "medianMs": 262.2596,
+      "p95Ms": 345.7076
+    },
+    {
+      "name": "six_mid_shift",
+      "n": 20,
+      "batch": 1,
+      "medianMs": 12.8292,
+      "p95Ms": 14.7541
+    }
+  ]
+}

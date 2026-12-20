@@ -1,0 +1,109 @@
+{
+  "seed": 20261219,
+  "config": {
+    "pickers": 9,
+    "tables": 4,
+    "capacity": 68,
+    "policy": "fifo"
+  },
+  "metrics": {
+    "s": {
+      "at": 1723,
+      "picked": 1723,
+      "packed": 1723,
+      "shipped": 1723,
+      "units": 8509,
+      "shippedUnits": 8509,
+      "pickedUnits": 8509,
+      "pick": 0,
+      "pack": 0,
+      "ship": 0,
+      "moving": 68892,
+      "handling": 135822,
+      "activePick": 0,
+      "activePack": 0,
+      "staging": 0,
+      "onSite": 0,
+      "receipts": 643,
+      "hourUnits": 0,
+      "previousHour": 815,
+      "wave": "W-18",
+      "events": 15759,
+      "uph": 0,
+      "variation": -100,
+      "sla": {
+        "due": 1644,
+        "met": 1523,
+        "late": 121,
+        "openLate": 0,
+        "rate": 92.63990267639903
+      },
+      "travel": 33.65280342331253
+    },
+    "queues": {
+      "pick": {
+        "lane": "pick",
+        "peak": 98,
+        "time": 14015,
+        "total": 399758,
+        "pending": 0,
+        "arrivals": 1723,
+        "p95": 835,
+        "avg": 232.01276842716192
+      },
+      "pack": {
+        "lane": "pack",
+        "peak": 187,
+        "time": 18846,
+        "total": 2496772,
+        "pending": 0,
+        "arrivals": 1723,
+        "p95": 3332,
+        "avg": 1449.0841555426582
+      },
+      "ship": {
+        "lane": "ship",
+        "peak": 67,
+        "time": 19191,
+        "total": 1238518,
+        "pending": 0,
+        "arrivals": 1723,
+        "p95": 1262,
+        "avg": 718.8148578061521
+      }
+    },
+    "services": [
+      {
+        "service": "Express",
+        "count": 433,
+        "due": 433,
+        "met": 312,
+        "late": 121,
+        "openLate": 0,
+        "rate": 72.0554272517321
+      },
+      {
+        "service": "Standard",
+        "count": 912,
+        "due": 866,
+        "met": 866,
+        "late": 0,
+        "openLate": 0,
+        "rate": 100
+      },
+      {
+        "service": "Economy",
+        "count": 378,
+        "due": 345,
+        "met": 345,
+        "late": 0,
+        "openLate": 0,
+        "rate": 100
+      }
+    ],
+    "hours": 156,
+    "packingUsage": 84.51736111111111,
+    "pickUsage": 52.65277777777778,
+    "lead95": 4769
+  }
+}

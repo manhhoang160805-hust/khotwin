@@ -1,0 +1,49 @@
+{
+  "name": "khotwin",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Mô phỏng sự kiện rời rạc và phát lại ca kho 3D",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "check": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts",
+    "experiment": "tsx scripts/experiment.ts && tsx scripts/decisions.ts",
+    "experiment:decision": "tsx scripts/decisions.ts",
+    "pilot:sample": "tsx scripts/pilot.ts --sample && tsx scripts/diagnose.ts",
+    "pilot:diagnose": "tsx scripts/diagnose.ts",
+    "pilot": "tsx scripts/pilot.ts",
+    "audit": "node scripts/audit.mjs && node scripts/audit-decisions.mjs",
+    "bench": "tsx scripts/bench.ts",
+    "reproduce": "pnpm run experiment && pnpm run audit && pnpm run pilot:sample && pnpm run verify",
+    "build": "tsc --noEmit && vite build && node scripts/offline.mjs",
+    "offline": "node scripts/offline.mjs",
+    "start": "node scripts/serve.mjs",
+    "preview": "node scripts/serve.mjs",
+    "verify": "pnpm run check && pnpm run test && pnpm run build"
+  },
+  "engines": {
+    "node": ">=22.14"
+  },
+  "dependencies": {
+    "@fontsource/be-vietnam-pro": "5.3.1",
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "html-to-image": "1.11.13",
+    "lucide-react": "1.94.0",
+    "papaparse": "5.7.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/papaparse": "5.5.3",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.187.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "tsx": "4.23.16",
+    "typescript": "7.1.2",
+    "vite": "8.4.4"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "seed": 20261219,
+  "verified": true,
+  "eventCount": 15759,
+  "sources": {
+    "YMS": 216,
+    "OMS": 1723,
+    "WMS": 12097,
+    "TMS": 1723
+  },
+  "counts": {
+    "orders": 1723,
+    "units": 8509,
+    "shipped": 1723,
+    "eligible": 1644,
+    "met": 1523,
+    "late": 121,
+    "lateByClass": {
+      "Express": 121
+    },
+    "inboundPallets": 643
+  },
+  "sensitivity": [
+    {
+      "plan": "base",
+      "n": 30,
+      "originalSla": 93.367,
+      "extraSla": 84.24,
+      "deltaLate": 152.1,
+      "moreLate": 30,
+      "extraP95LeadMin": 103.654,
+      "extraOpen": 1.8
+    },
+    {
+      "plan": "transfer",
+      "n": 30,
+      "originalSla": 99.492,
+      "extraSla": 98.126,
+      "deltaLate": 22.867,
+      "moreLate": 29,
+      "extraP95LeadMin": 62.657,
+      "extraOpen": 0
+    },
+    {
+      "plan": "flexible",
+      "n": 30,
+      "originalSla": 100,
+      "extraSla": 100,
+      "deltaLate": 0,
+      "moreLate": 0,
+      "extraP95LeadMin": 92.256,
+      "extraOpen": 0
+    },
+    {
+      "plan": "balanced",
+      "n": 30,
+      "originalSla": 100,
+      "extraSla": 99.873,
+      "deltaLate": 2.133,
+      "moreLate": 6,
+      "extraP95LeadMin": 64.502,
+      "extraOpen": 0
+    }
+  ],
+  "resources": 19,
+  "maxVehicleLoad": 59,
+  "queueCheck": {
+    "pick": {
+      "peak": 98,
+      "time": 14015,
+      "total": 399758,
+      "p95": 835
+    },
+    "pack": {
+      "peak": 187,
+      "time": 18846,
+      "total": 2496772,
+      "p95": 3332
+    },
+    "ship": {
+      "peak": 67,
+      "time": 19191,
+      "total": 1238518,
+      "p95": 1262
+    }
+  },
+  "p95Lead": 4769,
+  "byCutoff": {
+    "Chờ đóng gói": 109,
+    "Đang đóng gói": 8,
+    "Đang phân loại": 4
+  },
+  "experiments": {
+    "cases": 900,
+    "seeds": 30,
+    "pairedGroups": 90,
+    "plans": 10,
+    "summaries": 30
+  }
+}
